@@ -36,6 +36,15 @@
 - Demo: https://vibedesign.tips/023-mobile-web/
 - Text: tips/023-mobile-web.md (17.2k characters)
 
+## 026 Overlay avoidance (rule)
+
+- Also called: 浮层避让的定位规则, 浮层避让, 弹窗避让, 菜单翻转, 边缘碰撞, 视窗边缘, 弹窗限高
+- Applies: Anything that floats over or beside the page: menus and submenus, dropdowns and selects, popovers and hover cards, tooltips (with an arrow, or following the pointer), toasts and snackbars, and dialogs, wherever their triggers can sit near an edge, under a sticky header or above a fixed bottom bar.
+- Signals: Popover, Menu, Dropdown, Tooltip, Toast or Dialog components; position absolute or fixed with hand-set top and left; Floating UI or Popper setups (flip, shift, size, hide, autoUpdate); a sticky header or a fixed bottom bar; menus cut off by the window or a scrolling panel; tooltips off screen by the right edge; dialogs taller than the window; toasts over a bottom bar.
+- Skip: Products with no overlays.
+- Demo: https://vibedesign.tips/026-overlay-avoidance/
+- Text: tips/026-overlay-avoidance.md (3.3k characters)
+
 ## Note: Design system pass (rule)
 
 - Also called: 去 AI 味的设计系统检查, 设计系统, 去 AI 味, AI Slop, Design Token, 间距体系, 精简文案

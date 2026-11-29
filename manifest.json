@@ -1,12 +1,12 @@
 {
   "name": "vibedesign-skills",
-  "version": "2026.11.26",
-  "released": "2026.11.26",
+  "version": "2026.11.29",
+  "released": "2026.11.29",
   "repository": "https://github.com/kubai087/vibedesign-skills",
   "skills": [
     {
       "name": "kubai-design-tips",
-      "tips": 25
+      "tips": 26
     },
     {
       "name": "kubai-skeuomorphic-buttons",
@@ -157,6 +157,12 @@
       "issue": "025",
       "tip": "Hover timing",
       "title": "悬停浮层的时间规则"
+    },
+    {
+      "name": "kubai-overlay-avoidance",
+      "issue": "026",
+      "tip": "Overlay avoidance",
+      "title": "浮层避让的定位规则"
     }
   ]
 }

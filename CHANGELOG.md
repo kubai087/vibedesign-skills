@@ -4,6 +4,11 @@ Every release of the Vibe Design Tips Skills. To update, see [INSTALL.md](INSTAL
 
 每次发布的改动。更新方法见 [INSTALL.md](INSTALL.md#update)。
 
+## 2026.11.29
+
+- Added `kubai-overlay-avoidance` (026 Overlay avoidance)
+- Updated `kubai-design-tips`: SKILL.md, catalog/components.md, catalog/index.md, tips/026-overlay-avoidance.md
+
 ## 2026.11.26
 
 Add 025 hover timing
