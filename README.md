@@ -2,7 +2,7 @@
 
 Agent Skills from [Vibe Design Tips](https://vibedesign.tips), Kubai's series "999 tips to make your vibe-coded product feel crafted". Each tip is a design rule or an effect with a live demo; the Skills let Claude Code, Codex, Cursor and other AI coding tools apply them to your product.
 
-Version 2026.11.29. See [CHANGELOG.md](CHANGELOG.md) for what changed.
+Version 2026.12.01. See [CHANGELOG.md](CHANGELOG.md) for what changed.
 
 [中文说明](#中文)
 
@@ -75,6 +75,7 @@ git -C ~/.vibedesign-skills pull --ff-only
 | 024 | `kubai-image-loading` | Image Loading | 生图点阵等待与出图 | [Demo](https://vibedesign.tips/024-image-loading/) |
 | 025 | `kubai-hover-timing` | Hover timing | 悬停浮层的时间规则 | [Demo](https://vibedesign.tips/025-hover-timing/) |
 | 026 | `kubai-overlay-avoidance` | Overlay avoidance | 浮层避让的定位规则 | [Demo](https://vibedesign.tips/026-overlay-avoidance/) |
+| 027 | `kubai-elastic-entrances` | Elastic entrances | 让元素的入场更精致 | [Demo](https://vibedesign.tips/027-elastic-entrances/) |
 
 ## 中文
 

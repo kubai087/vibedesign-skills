@@ -27,6 +27,15 @@
 - Demo: https://vibedesign.tips/015-ui-continuity/
 - Text: tips/015-ui-continuity.md (10.2k characters)
 
+## 027 Elastic entrances (rule)
+
+- Also called: 让元素的入场更精致, 弹性入场, 入场动画, 弹性动画, 浮层入场, 菜单动画, 弹簧动画, 回弹, 错开动画
+- Applies: Anything that appears, opens, expands or is replaced: menus, submenus, dropdowns, popovers, tooltips, hover cards, dialogs, sheets, drawers, command palettes, previews opened by a click, floating toolbars, toasts and banners, accordions, lists, grids and cards as they load or change, tab panels and page changes.
+- Signals: Elements that only fade in, or scale evenly from 0.9 or 0.95 with no regard to where they open from; transform-origin left at its default; one ease or ease-out on every entrance; springs or overshoot on large panels or on the page behind a dialog; previews that grow from the window centre instead of the click; accordions or new list items that jump the content below; containers and their content appearing at the same instant; closes that restart from the start instead of reversing.
+- Skip: Products with no motion at all by design, and screens where nothing appears or changes in place.
+- Demo: https://vibedesign.tips/027-elastic-entrances/
+- Text: tips/027-elastic-entrances.md (11.8k characters)
+
 ## Note: Popover origin (rule)
 
 - Also called: 弹出层从触发处展开, 弹出层锚点, 下拉菜单锚点, transform-origin

@@ -1,12 +1,12 @@
 {
   "name": "vibedesign-skills",
-  "version": "2026.11.29",
-  "released": "2026.11.29",
+  "version": "2026.12.01",
+  "released": "2026.12.01",
   "repository": "https://github.com/kubai087/vibedesign-skills",
   "skills": [
     {
       "name": "kubai-design-tips",
-      "tips": 26
+      "tips": 27
     },
     {
       "name": "kubai-skeuomorphic-buttons",
@@ -163,6 +163,12 @@
       "issue": "026",
       "tip": "Overlay avoidance",
       "title": "浮层避让的定位规则"
+    },
+    {
+      "name": "kubai-elastic-entrances",
+      "issue": "027",
+      "tip": "Elastic entrances",
+      "title": "让元素的入场更精致"
     }
   ]
 }

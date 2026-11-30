@@ -4,6 +4,11 @@ Every release of the Vibe Design Tips Skills. To update, see [INSTALL.md](INSTAL
 
 每次发布的改动。更新方法见 [INSTALL.md](INSTALL.md#update)。
 
+## 2026.12.01
+
+- Added `kubai-elastic-entrances` (027 Elastic entrances)
+- Updated `kubai-design-tips`: SKILL.md, catalog/index.md, catalog/motion.md, tips/027-elastic-entrances.md
+
 ## 2026.11.29
 
 - Added `kubai-overlay-avoidance` (026 Overlay avoidance)
