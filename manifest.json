@@ -1,12 +1,12 @@
 {
   "name": "vibedesign-skills",
-  "version": "2026.12.01",
-  "released": "2026.12.01",
+  "version": "2026.12.03",
+  "released": "2026.12.03",
   "repository": "https://github.com/kubai087/vibedesign-skills",
   "skills": [
     {
       "name": "kubai-design-tips",
-      "tips": 27
+      "tips": 28
     },
     {
       "name": "kubai-skeuomorphic-buttons",
@@ -169,6 +169,12 @@
       "issue": "027",
       "tip": "Elastic entrances",
       "title": "让元素的入场更精致"
+    },
+    {
+      "name": "kubai-layout-shift",
+      "issue": "028",
+      "tip": "Layout shift",
+      "title": "消除界面里的布局偏移"
     }
   ]
 }

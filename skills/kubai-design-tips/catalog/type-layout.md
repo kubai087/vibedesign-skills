@@ -17,3 +17,12 @@
 - Skip: Products without a docs or help section.
 - Demo: https://vibedesign.tips/008-wiki-layout/
 - Text: tips/008-wiki-layout.md (4.3k characters)
+
+## 028 Layout shift (rule)
+
+- Also called: 消除界面里的布局偏移, 界面跳动, 布局偏移, 布局抖动, 页面跳动, 累积布局偏移, 内容跳动, 元素移位, 加载跳动
+- Applies: Anything that changes size or appears after it is first shown: images, video, embeds and ad slots; lists, cards, feeds and search results that load; buttons and toggles whose label changes; form errors, hints and counters; updating numbers, badges, timers and progress; tabs, filters and navigation marked by weight; banners, toasts and sticky headers in the flow; web fonts; scrollbars and scroll locking; hover and focus styles.
+- Signals: img or video without width and height or aspect-ratio; image boxes with no size until loaded; skeletons that differ in size from the content; buttons that swap their text or add a spinner beside it, so their width jumps; error messages rendered only when present; numbers without tabular-nums; tabs or nav items that turn bold when chosen; hover or focus styles that add borders or padding; banners or notices inserted at the top of the page; @font-face without size-adjust or a matched fallback; body overflow hidden for dialogs without scrollbar-gutter; content that differs between server and client render.
+- Skip: Static pages where nothing loads or changes after the first paint.
+- Demo: https://vibedesign.tips/028-layout-shift/
+- Text: tips/028-layout-shift.md (10.2k characters)

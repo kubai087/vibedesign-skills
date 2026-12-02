@@ -4,6 +4,13 @@ Every release of the Vibe Design Tips Skills. To update, see [INSTALL.md](INSTAL
 
 每次发布的改动。更新方法见 [INSTALL.md](INSTALL.md#update)。
 
+## 2026.12.03
+
+Add 028 layout shift
+
+- Added `kubai-layout-shift` (028 Layout shift)
+- Updated `kubai-design-tips`: SKILL.md, catalog/index.md, catalog/type-layout.md, tips/028-layout-shift.md
+
 ## 2026.12.01
 
 - Added `kubai-elastic-entrances` (027 Elastic entrances)
