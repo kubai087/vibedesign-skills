@@ -4,6 +4,13 @@ Every release of the Vibe Design Tips Skills. To update, see [INSTALL.md](INSTAL
 
 每次发布的改动。更新方法见 [INSTALL.md](INSTALL.md#update)。
 
+## 2026.12.08
+
+Add 029 text overflow
+
+- Added `kubai-text-overflow` (029 Text overflow)
+- Updated `kubai-design-tips`: SKILL.md, catalog/index.md, catalog/type-layout.md, tips/029-text-overflow.md
+
 ## 2026.12.03
 
 Add 028 layout shift

@@ -1,12 +1,12 @@
 {
   "name": "vibedesign-skills",
-  "version": "2026.12.03",
-  "released": "2026.12.03",
+  "version": "2026.12.08",
+  "released": "2026.12.08",
   "repository": "https://github.com/kubai087/vibedesign-skills",
   "skills": [
     {
       "name": "kubai-design-tips",
-      "tips": 28
+      "tips": 29
     },
     {
       "name": "kubai-skeuomorphic-buttons",
@@ -175,6 +175,12 @@
       "issue": "028",
       "tip": "Layout shift",
       "title": "消除界面里的布局偏移"
+    },
+    {
+      "name": "kubai-text-overflow",
+      "issue": "029",
+      "tip": "Text overflow",
+      "title": "内容放不下时的处理方式"
     }
   ]
 }

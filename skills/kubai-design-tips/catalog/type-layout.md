@@ -26,3 +26,12 @@
 - Skip: Static pages where nothing loads or changes after the first paint.
 - Demo: https://vibedesign.tips/028-layout-shift/
 - Text: tips/028-layout-shift.md (10.2k characters)
+
+## 029 Text overflow (rule)
+
+- Also called: 内容放不下时的处理方式, 文字截断, 文字溢出, 省略号, 中间截断, 截断提示, 渐隐遮罩, 响应式降级
+- Applies: Any text or row of items that can be longer than its room: names, titles and identifiers in lists, tables, menus and selects; invoice numbers, file names, paths, URLs, keys and account numbers that share a start; tabs, chips, filters, breadcrumbs, toolbars and avatar stacks; figures in cards and tables; buttons, placeholders and status pills in narrow windows; clamped previews and user content.
+- Signals: text-overflow: ellipsis on every label; IDs or file names that share a start and are cut at the end; tabs or chips each cut with an ellipsis; scrolling lists or tab rows with no edge fade, or a fade that stays at the end; title attributes or tooltips on text that is not cut; tooltips with a long delay or placed far from the text; numbers or prices that can be cut; flex children without min-width: 0 that overflow; no container queries or breakpoints for narrow columns.
+- Skip: Screens with fixed, short copy that always fits at every supported width and language.
+- Demo: https://vibedesign.tips/029-text-overflow/
+- Text: tips/029-text-overflow.md (9.5k characters)
