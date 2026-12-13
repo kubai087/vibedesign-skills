@@ -36,6 +36,15 @@
 - Demo: https://vibedesign.tips/027-elastic-entrances/
 - Text: tips/027-elastic-entrances.md (11.8k characters)
 
+## 030 Streaming text (rule)
+
+- Also called: AI 流式文字的出现效果, 流式输出, 流式文字, 打字机效果, 逐字出现, 文字入场, AI 回答动画, 思考中动画
+- Applies: Any place AI text streams in as it is generated: chat answers, AI writing and editing, search summaries, agent steps and tool output, code blocks and tables written live, and the wait before the first words.
+- Signals: Chunks appended to the text as each one lands, so it jerks between bursts and stalls; a re-render per chunk; new words with no transition, or a fade restarted on every re-render; a generic spinner or three dots before the first words; a typewriter caret effect with a fixed delay per character; half-written Markdown markers shown while streaming; auto-scroll that pulls the reader back down while they read.
+- Skip: Products that show AI answers only once they are complete, and text that does not stream.
+- Demo: https://vibedesign.tips/030-streaming-text/
+- Text: tips/030-streaming-text.md (10.3k characters)
+
 ## Note: Popover origin (rule)
 
 - Also called: 弹出层从触发处展开, 弹出层锚点, 下拉菜单锚点, transform-origin

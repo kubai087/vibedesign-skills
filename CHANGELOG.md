@@ -4,6 +4,14 @@ Every release of the Vibe Design Tips Skills. To update, see [INSTALL.md](INSTAL
 
 每次发布的改动。更新方法见 [INSTALL.md](INSTALL.md#update)。
 
+## 2026.12.14
+
+Add 030 Streaming text: five ways streamed AI text can appear, with pace and unit guidance.
+
+- Added `kubai-streaming-text` (030 Streaming text)
+- Updated `kubai-design-tips`: SKILL.md, catalog/index.md, catalog/motion.md, tips/017-loading-states.md, tips/030-streaming-text.md
+- Updated `kubai-loading-states` (017 Loading states): SKILL.md
+
 ## 2026.12.08
 
 Add 029 text overflow
