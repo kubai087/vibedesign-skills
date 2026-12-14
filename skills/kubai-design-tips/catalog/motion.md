@@ -45,6 +45,15 @@
 - Demo: https://vibedesign.tips/030-streaming-text/
 - Text: tips/030-streaming-text.md (10.3k characters)
 
+## 031 Agent loaders (rule)
+
+- Also called: AI Agent 状态加载动画, 加载动画, Loading 动画, 转圈, 思考中动画, Agent 状态, 工具调用进度, 审批确认
+- Applies: Any place an AI agent or assistant shows what it is doing: thinking indicators, step and tool-call lists, approval prompts, status lines, queued or rate-limited states, and how a step or a turn ends, in success or failure.
+- Signals: One generic spinner for every state, or three bouncing dots; a different icon per step that swaps without transition; no visible difference between thinking, running a tool and waiting for the user; a spinner that is replaced abruptly by a check mark; a list where every row carries its own spinner; elapsed times that disagree with what is printed afterwards; approval prompts that show raw code instead of the plan.
+- Skip: Products without an AI agent or long-running steps, and simple one-off loading of a page or an image.
+- Demo: https://vibedesign.tips/031-agent-loaders/
+- Text: tips/031-agent-loaders.md (11.4k characters)
+
 ## Note: Popover origin (rule)
 
 - Also called: 弹出层从触发处展开, 弹出层锚点, 下拉菜单锚点, transform-origin

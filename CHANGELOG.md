@@ -4,6 +4,11 @@ Every release of the Vibe Design Tips Skills. To update, see [INSTALL.md](INSTAL
 
 每次发布的改动。更新方法见 [INSTALL.md](INSTALL.md#update)。
 
+## 2026.12.15
+
+- Added `kubai-agent-loaders` (031 Agent loaders)
+- Updated `kubai-design-tips`: SKILL.md, catalog/index.md, catalog/motion.md, tips/031-agent-loaders.md
+
 ## 2026.12.14
 
 Add 030 Streaming text: five ways streamed AI text can appear, with pace and unit guidance.

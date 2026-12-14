@@ -4,7 +4,7 @@ Read the categories that match the product, then the tips they list.
 Kinds: a rule is a judgment most products need, so check it in every review; an effect is a look people choose, so suggest it only where the product has a place for it or when the user asks.
 
 - catalog/feedback.md (Feedback and states). rules: 009 Overlays, 016 Toast or notification, 017 Loading states, 022 Empty states, 025 Hover timing.
-- catalog/motion.md (Motion and transitions). rules: 005 Drag to reorder, 011 Easing curves, 015 UI continuity, 027 Elastic entrances, 030 Streaming text, Note: Popover origin; effects: 006 Book cards, 014 Card delete, 019 Scroll cards.
+- catalog/motion.md (Motion and transitions). rules: 005 Drag to reorder, 011 Easing curves, 015 UI continuity, 027 Elastic entrances, 030 Streaming text, 031 Agent loaders, Note: Popover origin; effects: 006 Book cards, 014 Card delete, 019 Scroll cards.
 - catalog/components.md (Components and surfaces). rules: 002 Cascade menu, 004 Continuous corners, 020 Choice controls, 023 Mobile web pages, 026 Overlay avoidance, Note: Design system pass; effects: 001 Skeuomorphic buttons, 010 Liquid glass, 012 Message bubbles.
 - catalog/type-layout.md (Type and layout). rules: 007 Type switches, 008 Wiki layout, 028 Layout shift, 029 Text overflow.
 - catalog/effects.md (Visual effects). effects: 003 ASCII and dither, 013 Shockwave glow, 018 Holo card, 021 Ring cards, 024 Image Loading.
@@ -43,5 +43,6 @@ Each tip by number and English name (notes, outside the numbered tips, come last
 - 028 Layout shift: 消除界面里的布局偏移, 界面跳动, 布局偏移, 布局抖动, 页面跳动, 累积布局偏移, 内容跳动, 元素移位, 加载跳动 (catalog/type-layout.md)
 - 029 Text overflow: 内容放不下时的处理方式, 文字截断, 文字溢出, 省略号, 中间截断, 截断提示, 渐隐遮罩, 响应式降级 (catalog/type-layout.md)
 - 030 Streaming text: AI 流式文字的出现效果, 流式输出, 流式文字, 打字机效果, 逐字出现, 文字入场, AI 回答动画, 思考中动画 (catalog/motion.md)
+- 031 Agent loaders: AI Agent 状态加载动画, 加载动画, Loading 动画, 转圈, 思考中动画, Agent 状态, 工具调用进度, 审批确认 (catalog/motion.md)
 - Note: Design system pass: 去 AI 味的设计系统检查, 设计系统, 去 AI 味, AI Slop, Design Token, 间距体系, 精简文案 (catalog/components.md)
 - Note: Popover origin: 弹出层从触发处展开, 弹出层锚点, 下拉菜单锚点, transform-origin (catalog/motion.md)

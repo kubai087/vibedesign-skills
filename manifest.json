@@ -1,12 +1,12 @@
 {
   "name": "vibedesign-skills",
-  "version": "2026.12.14",
-  "released": "2026.12.14",
+  "version": "2026.12.15",
+  "released": "2026.12.15",
   "repository": "https://github.com/kubai087/vibedesign-skills",
   "skills": [
     {
       "name": "kubai-design-tips",
-      "tips": 30
+      "tips": 31
     },
     {
       "name": "kubai-skeuomorphic-buttons",
@@ -187,6 +187,12 @@
       "issue": "030",
       "tip": "Streaming text",
       "title": "AI 流式文字的出现效果"
+    },
+    {
+      "name": "kubai-agent-loaders",
+      "issue": "031",
+      "tip": "Agent loaders",
+      "title": "AI Agent 状态加载动画"
     }
   ]
 }
