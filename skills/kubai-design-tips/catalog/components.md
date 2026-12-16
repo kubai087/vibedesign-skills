@@ -45,6 +45,15 @@
 - Demo: https://vibedesign.tips/026-overlay-avoidance/
 - Text: tips/026-overlay-avoidance.md (3.3k characters)
 
+## 032 Scroll bars (rule)
+
+- Also called: 滚动条的 6 个设计细节, 滚动条, 自定义滚动条, 细滚动条, 叠加滚动条, 横向滚动条, 搜索标记, 对话刻度, 位置气泡
+- Applies: Any scroll area in a product: the page, sidebars and navigation, lists, chat and document views, wide tables, menus, selects and popovers, dialogs and code blocks; long chats or documents that can be searched or have turns and headings; long lists grouped by date, letter or category.
+- Signals: ::-webkit-scrollbar styles that force wide classic bars on macOS; panels and narrow lists that lose about 15px to grey scroll bar gutters; a scroll bar library that reimplements scrolling with transforms; a thumb that fills most of a short menu; a wide table whose horizontal bar sits at its own bottom, out of view; in-page search with no marks on the track; long chats with no way to jump between turns; content that sits under an overlay bar and cannot be clicked.
+- Skip: Products that keep the platform's own scroll bars on purpose, and native apps whose system scroll indicators already follow the platform.
+- Demo: https://vibedesign.tips/032-scrollbars/
+- Text: tips/032-scrollbars.md (9.6k characters)
+
 ## Note: Design system pass (rule)
 
 - Also called: 去 AI 味的设计系统检查, 设计系统, 去 AI 味, AI Slop, Design Token, 间距体系, 精简文案
