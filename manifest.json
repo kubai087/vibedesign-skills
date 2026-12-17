@@ -1,12 +1,12 @@
 {
   "name": "vibedesign-skills",
-  "version": "2026.12.17",
-  "released": "2026.12.17",
+  "version": "2026.12.18",
+  "released": "2026.12.18",
   "repository": "https://github.com/kubai087/vibedesign-skills",
   "skills": [
     {
       "name": "kubai-design-tips",
-      "tips": 32
+      "tips": 33
     },
     {
       "name": "kubai-skeuomorphic-buttons",
@@ -199,6 +199,12 @@
       "issue": "032",
       "tip": "Scroll bars",
       "title": "滚动条的 6 个设计细节"
+    },
+    {
+      "name": "kubai-crowded-layouts",
+      "issue": "033",
+      "tip": "Crowded layouts",
+      "title": "元素很多时的 4 个布局技巧"
     }
   ]
 }

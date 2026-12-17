@@ -35,3 +35,12 @@
 - Skip: Screens with fixed, short copy that always fits at every supported width and language.
 - Demo: https://vibedesign.tips/029-text-overflow/
 - Text: tips/029-text-overflow.md (9.5k characters)
+
+## 033 Crowded layouts (rule)
+
+- Also called: 元素很多时的 4 个布局技巧, 布局, 信息层级, 分隔方式, 框中框, 卡片布局, 信息分组, 组件选择, 四角布局
+- Applies: Any screen where a dozen or more elements share a small area: detail panels and drawers, list and board cards, table rows with many fields, settings and profile pages, dashboard cards, forms, headers and toolbars, dialogs.
+- Signals: Every fact written as a "Label: value" line; a box with a heading round every group and boxes inside boxes; nested corners that are not concentric; status, owner and date in a different place on every card; labels that repeat what the column or value already says; members listed as a line of names; progress spelled out as a sentence; a status shown as text next to an Edit button; a row of buttons of the same weight; many coloured tags; long descriptions squeezed into a grid of short facts.
+- Skip: Screens with only a few elements and clear groups, and dense views that are meant to be read as plain tables or documents.
+- Demo: https://vibedesign.tips/033-crowded-layouts/
+- Text: tips/033-crowded-layouts.md (7.7k characters)

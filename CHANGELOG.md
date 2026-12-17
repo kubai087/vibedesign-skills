@@ -4,6 +4,11 @@ Every release of the Vibe Design Tips Skills. To update, see [INSTALL.md](INSTAL
 
 每次发布的改动。更新方法见 [INSTALL.md](INSTALL.md#update)。
 
+## 2026.12.18
+
+- Added `kubai-crowded-layouts` (033 Crowded layouts)
+- Updated `kubai-design-tips`: SKILL.md, catalog/index.md, catalog/type-layout.md, tips/033-crowded-layouts.md
+
 ## 2026.12.17
 
 - Added `kubai-scrollbars` (032 Scroll bars)

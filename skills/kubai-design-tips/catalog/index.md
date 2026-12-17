@@ -6,7 +6,7 @@ Kinds: a rule is a judgment most products need, so check it in every review; an 
 - catalog/feedback.md (Feedback and states). rules: 009 Overlays, 016 Toast or notification, 017 Loading states, 022 Empty states, 025 Hover timing.
 - catalog/motion.md (Motion and transitions). rules: 005 Drag to reorder, 011 Easing curves, 015 UI continuity, 027 Elastic entrances, 030 Streaming text, 031 Agent loaders, Note: Popover origin; effects: 006 Book cards, 014 Card delete, 019 Scroll cards.
 - catalog/components.md (Components and surfaces). rules: 002 Cascade menu, 004 Continuous corners, 020 Choice controls, 023 Mobile web pages, 026 Overlay avoidance, 032 Scroll bars, Note: Design system pass; effects: 001 Skeuomorphic buttons, 010 Liquid glass, 012 Message bubbles.
-- catalog/type-layout.md (Type and layout). rules: 007 Type switches, 008 Wiki layout, 028 Layout shift, 029 Text overflow.
+- catalog/type-layout.md (Type and layout). rules: 007 Type switches, 008 Wiki layout, 028 Layout shift, 029 Text overflow, 033 Crowded layouts.
 - catalog/effects.md (Visual effects). effects: 003 ASCII and dither, 013 Shockwave glow, 018 Holo card, 021 Ring cards, 024 Image Loading.
 
 ## Names
@@ -45,5 +45,6 @@ Each tip by number and English name (notes, outside the numbered tips, come last
 - 030 Streaming text: AI 流式文字的出现效果, 流式输出, 流式文字, 打字机效果, 逐字出现, 文字入场, AI 回答动画, 思考中动画 (catalog/motion.md)
 - 031 Agent loaders: AI Agent 状态加载动画, 加载动画, Loading 动画, 转圈, 思考中动画, Agent 状态, 工具调用进度, 审批确认 (catalog/motion.md)
 - 032 Scroll bars: 滚动条的 6 个设计细节, 滚动条, 自定义滚动条, 细滚动条, 叠加滚动条, 横向滚动条, 搜索标记, 对话刻度, 位置气泡 (catalog/components.md)
+- 033 Crowded layouts: 元素很多时的 4 个布局技巧, 布局, 信息层级, 分隔方式, 框中框, 卡片布局, 信息分组, 组件选择, 四角布局 (catalog/type-layout.md)
 - Note: Design system pass: 去 AI 味的设计系统检查, 设计系统, 去 AI 味, AI Slop, Design Token, 间距体系, 精简文案 (catalog/components.md)
 - Note: Popover origin: 弹出层从触发处展开, 弹出层锚点, 下拉菜单锚点, transform-origin (catalog/motion.md)

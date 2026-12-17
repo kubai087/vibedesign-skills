@@ -2,7 +2,7 @@
 
 Agent Skills from [Vibe Design Tips](https://vibedesign.tips), Kubai's series "999 tips to make your vibe-coded product feel crafted". Each tip is a design rule or an effect with a live demo; the Skills let Claude Code, Codex, Cursor and other AI coding tools apply them to your product.
 
-Version 2026.12.17. See [CHANGELOG.md](CHANGELOG.md) for what changed.
+Version 2026.12.18. See [CHANGELOG.md](CHANGELOG.md) for what changed.
 
 [中文说明](#中文)
 
@@ -81,6 +81,7 @@ git -C ~/.vibedesign-skills pull --ff-only
 | 030 | `kubai-streaming-text` | Streaming text | AI 流式文字的出现效果 | [Demo](https://vibedesign.tips/030-streaming-text/) |
 | 031 | `kubai-agent-loaders` | Agent loaders | AI Agent 状态加载动画 | [Demo](https://vibedesign.tips/031-agent-loaders/) |
 | 032 | `kubai-scrollbars` | Scroll bars | 滚动条的 6 个设计细节 | [Demo](https://vibedesign.tips/032-scrollbars/) |
+| 033 | `kubai-crowded-layouts` | Crowded layouts | 元素很多时的 4 个布局技巧 | [Demo](https://vibedesign.tips/033-crowded-layouts/) |
 
 ## 中文
 
