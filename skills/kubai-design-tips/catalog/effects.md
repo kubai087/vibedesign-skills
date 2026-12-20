@@ -44,3 +44,12 @@
 - Skip: Images that arrive in well under a second (thumbnails, avatars, CDN feeds), long lists of small images loading together, text-only products, and quiet tools where a moving loading state would distract.
 - Demo: https://vibedesign.tips/024-image-loading/
 - Text: tips/024-image-loading.md (15.4k characters)
+
+## 034 Layered Wave Light (effect)
+
+- Also called: 分层波形光效果, 卡片光效, 悬停发光, Bento 卡片, 内发光, 边缘光, 撞色渐变, 像素抖动, 点阵背景
+- Applies: Products with a few cards that deserve attention on hover: bento grids on landing pages, feature and pricing cards, agent, integration and settings cards, hero tiles on a dashboard.
+- Signals: A bento or feature grid; cards whose hover only lifts, scales or adds a shadow; a conic or linear gradient glow on a card's border; a radial spotlight that follows the mouse; marketing pages for AI or developer products on a dark theme.
+- Skip: Dense lists, tables and grids of many similar cards, data-heavy dashboards, touch-only screens without hover, and quiet tools where a moving light would distract.
+- Demo: https://vibedesign.tips/034-bento-cards/
+- Text: tips/034-bento-cards.md (14.0k characters)

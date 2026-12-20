@@ -4,6 +4,11 @@ Every release of the Vibe Design Tips Skills. To update, see [INSTALL.md](INSTAL
 
 每次发布的改动。更新方法见 [INSTALL.md](INSTALL.md#update)。
 
+## 2026.12.20
+
+- Added `kubai-bento-cards` (034 Layered Wave Light)
+- Updated `kubai-design-tips`: SKILL.md, catalog/effects.md, catalog/index.md, tips/034-bento-cards.md
+
 ## 2026.12.18
 
 - Added `kubai-crowded-layouts` (033 Crowded layouts)
