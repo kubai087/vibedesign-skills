@@ -54,6 +54,15 @@
 - Demo: https://vibedesign.tips/031-agent-loaders/
 - Text: tips/031-agent-loaders.md (11.4k characters)
 
+## 035 Number Transitions (rule)
+
+- Also called: 数字变化的 6 种动效, 数字动画, 数字滚动, 数字翻牌, 翻页时钟, 计数动画, 余额动画, 点赞动画, 等宽数字
+- Applies: Any product with numbers that change while they are on screen: balances, prices and totals, cart quantities, like and follower counts, report figures, live stats and countdowns.
+- Signals: A number set by textContent or state with no transition; a count-up used for every number; digits that jump sideways as they change (proportional figures, or tabular-nums lost to a font shorthand); compact counts such as 10K; a countdown; libraries such as react-countup, odometer or NumberFlow.
+- Skip: Numbers that change several times a second, large tables and dense lists, and static figures that never change while in view.
+- Demo: https://vibedesign.tips/035-number-transitions/
+- Text: tips/035-number-transitions.md (11.2k characters)
+
 ## Note: Popover origin (rule)
 
 - Also called: 弹出层从触发处展开, 弹出层锚点, 下拉菜单锚点, transform-origin

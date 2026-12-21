@@ -1,12 +1,12 @@
 {
   "name": "vibedesign-skills",
-  "version": "2026.12.20",
-  "released": "2026.12.20",
+  "version": "2026.12.22",
+  "released": "2026.12.22",
   "repository": "https://github.com/kubai087/vibedesign-skills",
   "skills": [
     {
       "name": "kubai-design-tips",
-      "tips": 34
+      "tips": 35
     },
     {
       "name": "kubai-skeuomorphic-buttons",
@@ -211,6 +211,12 @@
       "issue": "034",
       "tip": "Layered Wave Light",
       "title": "分层波形光效果"
+    },
+    {
+      "name": "kubai-number-transitions",
+      "issue": "035",
+      "tip": "Number Transitions",
+      "title": "数字变化的 6 种动效"
     }
   ]
 }

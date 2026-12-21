@@ -4,6 +4,11 @@ Every release of the Vibe Design Tips Skills. To update, see [INSTALL.md](INSTAL
 
 每次发布的改动。更新方法见 [INSTALL.md](INSTALL.md#update)。
 
+## 2026.12.22
+
+- Added `kubai-number-transitions` (035 Number Transitions)
+- Updated `kubai-design-tips`: SKILL.md, catalog/index.md, catalog/motion.md, tips/035-number-transitions.md
+
 ## 2026.12.20
 
 - Added `kubai-bento-cards` (034 Layered Wave Light)
