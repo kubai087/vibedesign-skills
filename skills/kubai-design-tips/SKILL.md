@@ -1,6 +1,6 @@
 ---
 name: kubai-design-tips
-description: Review a product's UI against the Vibe Design Tips and suggest or apply fixes, or apply one tip the user names by its number, English name or Chinese name. Tips are 001 Skeuomorphic buttons, 002 Cascade menu, 003 ASCII and dither, 004 Continuous corners, 005 Drag to reorder, 006 Book cards, 007 Type switches, 008 Wiki layout, 009 Overlays, 010 Liquid glass, 011 Easing curves, 012 Message bubbles, 013 Shockwave glow, 014 Card delete, 015 UI continuity, 016 Toast or notification, 017 Loading states, 018 Holo card, 019 Scroll cards, 020 Choice controls, 021 Ring cards, 022 Empty states, 023 Mobile web pages, 024 Image Loading, 025 Hover timing, 026 Overlay avoidance, 027 Elastic entrances, 028 Layout shift, 029 Text overflow, 030 Streaming text, 031 Agent loaders, 032 Scroll bars, 033 Crowded layouts, 034 Layered Wave Light, 035 Number Transitions. Use when the user asks to review or polish UI quality, or names one of these tips or effects. 诊断界面质感，给出改造建议和任务；也可以按期号或名称指定某一期，如“019”“滚动卡片”“液态玻璃”。
+description: UI design rules and effects with exact values (Kubai's Vibe Design Tips). Use whenever the user builds, fixes, reviews or polishes an interface, even if they name no tip and describe only a symptom. Covers buttons, menus, dropdowns, tooltips, dialogs, drawers, toasts, forms, switches, selects, tabs, cards, scroll bars, corner radii, design tokens; hover delays, easing, open and close animation, page transitions, drag and drop, delete, scroll effects; loading, skeletons, empty and error states; changing numbers, streamed AI text, agent status, chat bubbles, generated images; wrapping, truncation, Chinese typography, layout shift, crowded screens, docs pages, mobile web, Safari, home screen icons and installed web apps; glass, holographic, glow, ASCII and 3D card effects. Also when they give a tip's number or name. 做界面、改界面、诊断界面质感时使用，只描述一个小问题也算，如“数字一变旁边就晃”“弹窗被挡住”“悬停提示太慢”；也可以按期号或名称指定，如“019”“液态玻璃”。
 ---
 
 # Vibe Design Tips
@@ -13,16 +13,25 @@ The catalog also holds a few notes: rules from Kubai's other posts, outside the 
 
 Paths below (catalog/index.md, tips/017-loading-states.md, notes/popover-origin.md) are relative to the folder that holds this file.
 
-Read only what the task needs: catalog/index.md, the categories that apply, then the chosen tips.
+Always start with catalog/index.md: it lists every point each tip covers. Then read only the tips, or for a review the category pages, that the task needs. Never decide from a tip's title, or from memory, that no tip covers something.
 
 ## Three ways in
 
-**A. The user names an effect or a tip** ("add liquid glass", "fix our toasts", "019", "给首页加滚动卡片").
-The user may give its number, its English name, its Chinese title or another name for it or for one of its effects; the Names list in catalog/index.md has them all. If the Skill was started with nothing but a tip's number or name, this is the way in. Find the tip, read it, and follow it, including the questions it says to ask first. If the name fits more than one tip, ask which one the user means.
+**A. The user names a tip or an effect, or asks about one thing** ("add liquid glass", "019", "给首页加滚动卡片", "the tooltip takes too long to show", "数字一变旁边的字就晃").
+Most requests are of the second kind: they describe a symptom, a component or a wish, and the answer is one point inside a tip whose title says nothing about it.
+1. Restate the request as what is on screen, what happens to it and when (a number, changes width, on update).
+2. Read every line under "Find a tip" in catalog/index.md and match by meaning, on names and on the points after "Covers". Do not stop at the first line that shares a word with the request: a dropdown that is cut off, one that opens from the wrong corner and one that should be a segmented control belong to three different tips.
+3. Take every tip that answers the request, usually one to three, and read their texts. If a request has several parts, do this for each part.
+4. If no line fits, search the text of tips/ and notes/ for the thing and its synonyms, in English (the texts are in English) and with the CSS property or component name. Only when that finds nothing, say that no tip covers it, then help without one.
+5. Say in one line which tips you are using. For one point, follow only the sections that answer it, and skip the tip's product-wide survey, report and questions that do not bear on it. For a whole tip or effect, follow all of it, including the questions it says to ask first.
+
+Ask which tip the user means only when they gave a name that fits several and the request does not settle it. If the Skill was started with nothing but a tip's number or name, this is the way in.
+
+When the user is building or changing a screen without asking for tips, look up its parts the same way and apply the rules that fit as you write the code. Leave effects out unless they ask for one.
 
 **B. The user asks for a review** ("what could feel better in this app?").
 1. Read the product: platform and stack, the main screens, shared components, tokens and motion. Tell the user in a few lines what you found.
-2. Read catalog/index.md and the categories that apply. Check every rule against its signals in the code. Consider an effect only where the product has the place it fits.
+2. Read catalog/index.md and every category page that has rules, not only those whose title seems to match. Check every rule against its signals in the code. Consider an effect only where the product has the place it fits.
 3. Report a table of at most 8 rows, the most value for the least work first: where, what happens now, what to change, the tip (with its demo link, or a note's source link), and the size of the change (S, M or L). Then say in one line what you checked and found fine, and name anything no tip covers.
 4. Change no code. Ask which rows to take on.
 
