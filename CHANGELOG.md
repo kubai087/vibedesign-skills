@@ -4,6 +4,11 @@ Every release of the Vibe Design Tips Skills. To update, see [INSTALL.md](INSTAL
 
 每次发布的改动。更新方法见 [INSTALL.md](INSTALL.md#update)。
 
+## 2026.12.23
+
+- Added `kubai-sidebar-styles` (036 Sidebar Styles)
+- Updated `kubai-design-tips`: catalog/index.md, catalog/type-layout.md, tips/036-sidebar-styles.md
+
 ## 2026.12.22.2
 
 Requests about one point inside a tip now find that tip: the index lists every point each tip covers, and the Skill loads for those subjects without naming a tip. 只问某一期里的一个知识点，也能找到对应的那一期：索引列出每期涉及的全部知识点，不点名期数也会加载。

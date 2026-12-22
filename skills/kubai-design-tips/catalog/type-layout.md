@@ -44,3 +44,12 @@
 - Skip: Screens with only a few elements and clear groups, and dense views that are meant to be read as plain tables or documents.
 - Demo: https://vibedesign.tips/033-crowded-layouts/
 - Text: tips/033-crowded-layouts.md (7.7k characters)
+
+## 036 Sidebar Styles (rule)
+
+- Also called: 侧边栏的 3 种样式改造, 侧边栏, 侧栏, 导航栏, 折叠侧边栏, 悬浮侧边栏, 图标栏, 抽屉菜单, 全屏菜单
+- Applies: Products with a persistent sidebar: consoles and admin panels, dashboards, editors and canvases, inboxes, document and chat apps, and their phone layouts.
+- Signals: A sidebar with both a border and its own fill or shadow; icons that move sideways or up when it folds; a fold button that is drawn in two places; labels that wrap while the width animates; a flash of the open sidebar after a reload; a detail pane that squeezes the page; a desktop sidebar shrunk onto a phone.
+- Skip: Marketing sites, single-page tools and products with only a few sections that need no sidebar.
+- Demo: https://vibedesign.tips/036-sidebar-styles/
+- Text: tips/036-sidebar-styles.md (9.3k characters)

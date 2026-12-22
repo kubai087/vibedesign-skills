@@ -1,12 +1,12 @@
 {
   "name": "vibedesign-skills",
-  "version": "2026.12.22.2",
-  "released": "2026.12.22",
+  "version": "2026.12.23",
+  "released": "2026.12.23",
   "repository": "https://github.com/kubai087/vibedesign-skills",
   "skills": [
     {
       "name": "kubai-design-tips",
-      "tips": 35
+      "tips": 36
     },
     {
       "name": "kubai-skeuomorphic-buttons",
@@ -217,6 +217,12 @@
       "issue": "035",
       "tip": "Number Transitions",
       "title": "数字变化的 6 种动效"
+    },
+    {
+      "name": "kubai-sidebar-styles",
+      "issue": "036",
+      "tip": "Sidebar Styles",
+      "title": "侧边栏的 3 种样式改造"
     }
   ]
 }
