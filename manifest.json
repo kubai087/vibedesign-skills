@@ -1,12 +1,12 @@
 {
   "name": "vibedesign-skills",
-  "version": "2026.12.23",
-  "released": "2026.12.23",
+  "version": "2026.12.29",
+  "released": "2026.12.29",
   "repository": "https://github.com/kubai087/vibedesign-skills",
   "skills": [
     {
       "name": "kubai-design-tips",
-      "tips": 36
+      "tips": 37
     },
     {
       "name": "kubai-skeuomorphic-buttons",
@@ -223,6 +223,12 @@
       "issue": "036",
       "tip": "Sidebar Styles",
       "title": "侧边栏的 3 种样式改造"
+    },
+    {
+      "name": "kubai-long-lists",
+      "issue": "037",
+      "tip": "Long Lists",
+      "title": "长列表与长内容改造"
     }
   ]
 }

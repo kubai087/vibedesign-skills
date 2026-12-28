@@ -54,6 +54,15 @@
 - Demo: https://vibedesign.tips/032-scrollbars/
 - Text: tips/032-scrollbars.md (9.6k characters)
 
+## 037 Long Lists (rule)
+
+- Also called: 长列表与长内容改造, 分页, 分页器, 页码栏, 加载更多, 无限滚动, 滚动加载, 长列表, 展开收起, 查看更多, 信息流
+- Applies: Products with lists or sections longer than one screen: orders, invoices, logs and members, product and article pages, comments, search results, feeds and galleries, on the web and on phones.
+- Signals: Infinite scroll used for every list; an IntersectionObserver or onEndReached above a footer; a page number held only in component state; a detail page that comes back to the top of the list; a page bar that scrolls away inside a small module; an accordion that hides all of a long section; images without a width, height or aspect ratio.
+- Skip: Lists that fit in about one and a half screens, and short fixed menus or settings.
+- Demo: https://vibedesign.tips/037-long-lists/
+- Text: tips/037-long-lists.md (9.1k characters)
+
 ## Note: Design system pass (rule)
 
 - Also called: 去 AI 味的设计系统检查, 设计系统, 去 AI 味, AI Slop, Design Token, 间距体系, 精简文案, 风格统一, 硬编码颜色, 组件重复, 暗色模式

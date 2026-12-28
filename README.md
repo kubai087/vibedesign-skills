@@ -2,7 +2,7 @@
 
 Agent Skills from [Vibe Design Tips](https://vibedesign.tips), Kubai's series "999 tips to make your vibe-coded product feel crafted". Each tip is a design rule or an effect with a live demo; the Skills let Claude Code, Codex, Cursor and other AI coding tools apply them to your product.
 
-Version 2026.12.23. See [CHANGELOG.md](CHANGELOG.md) for what changed.
+Version 2026.12.29. See [CHANGELOG.md](CHANGELOG.md) for what changed.
 
 [中文说明](#中文)
 
@@ -85,6 +85,7 @@ git -C ~/.vibedesign-skills pull --ff-only
 | 034 | `kubai-bento-cards` | Layered Wave Light | 分层波形光效果 | [Demo](https://vibedesign.tips/034-bento-cards/) |
 | 035 | `kubai-number-transitions` | Number Transitions | 数字变化的 6 种动效 | [Demo](https://vibedesign.tips/035-number-transitions/) |
 | 036 | `kubai-sidebar-styles` | Sidebar Styles | 侧边栏的 3 种样式改造 | [Demo](https://vibedesign.tips/036-sidebar-styles/) |
+| 037 | `kubai-long-lists` | Long Lists | 长列表与长内容改造 | [Demo](https://vibedesign.tips/037-long-lists/) |
 
 ## 中文
 

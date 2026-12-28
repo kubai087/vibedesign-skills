@@ -4,6 +4,11 @@ Every release of the Vibe Design Tips Skills. To update, see [INSTALL.md](INSTAL
 
 每次发布的改动。更新方法见 [INSTALL.md](INSTALL.md#update)。
 
+## 2026.12.29
+
+- Added `kubai-long-lists` (037 Long Lists)
+- Updated `kubai-design-tips`: catalog/components.md, catalog/index.md, tips/037-long-lists.md
+
 ## 2026.12.23
 
 - Added `kubai-sidebar-styles` (036 Sidebar Styles)
